@@ -1,0 +1,59 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: white;
+}
+
+.dark .header {
+  background-color: #1f2937;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #111827;
+}
+
+.dark .logo {
+  color: white;
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #111827;
+  font-weight: 500;
+}
+
+.dark .nav-links a {
+  color: white;
+}
+
+.nav-btn {
+  padding: 0.3rem 0.8rem;
+  border: 1px solid #111827;
+  border-radius: 5px;
+}
+
+.dark .nav-btn {
+  border-color: white;
+}
+
+.nav-container button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
